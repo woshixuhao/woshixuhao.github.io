@@ -1,0 +1,16 @@
+{
+    "name": "小秀秀.我爱你",
+    "short_name": "小秀秀",
+    "description": "我们在一起的每一天",
+    "lang": "zh-CN",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#f6f1ea",
+    "theme_color": "#f6f1ea",
+    "icons": [
+        { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+        { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}
